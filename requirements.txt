@@ -1,0 +1,22 @@
+The required python libraries used to run the project are-
+NumPy
+Pandad
+Matlpotlib
+Seaborn
+Scikit-Learn modules which are
+tranin_test_split
+GridsearchCv
+OneHotEncoder
+StandardScalar
+ColoumnTransformer
+LogisticRegression
+DecisionTreeClassifier
+accuracy_score
+precision_score
+recall_score
+f1_score
+roc_auc_score
+average_precisin_score
+confusion_matrix
+classsification_report
+precision_recall_curve
