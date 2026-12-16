@@ -13,4 +13,12 @@ new columns like temperature difference, torque-Rotationalspeed product which wi
 Then the next step in the machine learning pipeline is model building.Model building is the process of selecting a machine learning algorithm and training it based on that algorithm
 so that it can learn patterns and make predictions on new data.Algorithms used in our project are LogisticRegression,DecisionTree,RandomForestClassifer.Then using fit to make the machine
 train from the given algorithms and set of data passed through that algorithm.
-Next Is Hyperparameter tuning-Which means 
+Next Is Hyperparameter tuning-Which means the process of finding the best combination of settings for a machine learning algorithm to improve its performance.
+In our project we have used grid searchcv to find the best hyper meters.It Cretes the list of hyperparameter values, creates different combinations and train and evaluate models based on that.Then we tuned all the methods.Found all the parameters then we selected F1 score for knowing which method is best for training the model.
+Next phase is Model Evaluation in this stage the measuring of how well a trained machine learning model performs on unseen data.It helps to know weather the model makes correct descions or wrong decsions.In our model we have predicted accuracy,f1 score,prescion,recall,confusion matrix to understand how well the model is working.
+Then we have done decision threshold optimisation which means the process of selecting a suitable probability cutoff for classifying the output into different classes.
+By default, the classification threshold is 0.5.
+In our project:
+If the predicted probability is greater than or equal to the selected threshold, the machine is classified as a failure.
+If the predicted probability is below the threshold, the machine is classified as a non-failure.We used the Precision-Recall Curve and F1-score to find a suitable threshold using validation data.After selecting the threshold, we used it to make predictions on the test data and performed the final evaluation.
+So using machine learning algorithm and libraries of python we have found out how to train a machine based on the very large amount of data.The machine understand the data and predict the outputs based on it.Machine learning doesn't simply memorise the available data; it learns patterns from training data and uses those patterns to predict outcomes for unseen data.
